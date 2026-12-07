@@ -395,6 +395,18 @@ img.responsive {
   }
 }
 
+@media (min-width: 601px) {
+  .sidebar nav {
+    padding-top: clamp(4.5rem, 10vw, 8.5rem);
+  }
+}
+
+@media (max-width: 600px) {
+  .sidebar nav {
+    padding-top: 3.5rem;
+  }
+}
+
 /* Solen-style animated gradient background */
 body {
   background: linear-gradient(270deg, #e0e0ff, #fcffe0, #e0ffe0, #fff0ff) !important;
@@ -428,4 +440,32 @@ body.live-page {
 body.live-page .sidebar,
 body.live-page .content {
   background: transparent !important;
+}
+
+/* Shared full-width name banner */
+body::before {
+  content: "PAULINE HOGSTRAND";
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 2000;
+  width: 100vw;
+  height: clamp(4.5rem, 10vw, 8.5rem);
+  overflow: hidden;
+  pointer-events: none;
+  color: #000;
+  font-family: "Times New Roman", Times, serif;
+  font-size: clamp(4.5rem, 10vw, 9.5rem);
+  font-weight: normal;
+  line-height: 0.82;
+  letter-spacing: -0.055em;
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  body::before {
+    height: 3.5rem;
+    font-size: 17vw;
+    letter-spacing: -0.06em;
+  }
 }
