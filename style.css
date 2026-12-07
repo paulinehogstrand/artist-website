@@ -33,7 +33,7 @@ body {
 
 .content {
   margin-left: 220px;
-  margin-top: 40px;      /* Add this line for top margin */
+  margin-top: clamp(4.5rem, 10vw, 8.5rem);
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -120,7 +120,8 @@ body {
 }
 
 .sidebar nav a:nth-of-type(1) {
-  margin-bottom: 16px;
+  width: auto;
+  margin-bottom: 0;
 }
 
 .sidebar nav a:hover {
@@ -442,18 +443,19 @@ body.live-page .content {
   background: transparent !important;
 }
 
-/* Shared full-width name banner */
-body::before {
-  content: "PAULINE HOGSTRAND";
+/* Shared full-width name banner link */
+.name-banner {
   position: fixed;
   top: 0;
   left: 0;
-  z-index: 2000;
+  z-index: 3000;
+  display: block;
   width: 100vw;
   height: clamp(4.5rem, 10vw, 8.5rem);
   overflow: hidden;
-  pointer-events: none;
+  pointer-events: auto;
   color: #000;
+  text-decoration: none;
   font-family: "Times New Roman", Times, serif;
   font-size: clamp(4.5rem, 10vw, 9.5rem);
   font-weight: normal;
@@ -462,10 +464,18 @@ body::before {
   white-space: nowrap;
 }
 
+.name-banner:hover {
+  color: #000;
+}
+
 @media (max-width: 600px) {
-  body::before {
+  .name-banner {
     height: 3.5rem;
     font-size: 17vw;
     letter-spacing: -0.06em;
+  }
+
+  .content {
+    margin-top: 0;
   }
 }
