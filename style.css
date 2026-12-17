@@ -126,6 +126,11 @@ body {
 
 .sidebar nav a:hover {
   color: #333;
+  background-color: transparent;
+}
+
+.sidebar nav a:hover > span {
+  background-color: #ffff00;
 }
 
 .sidebar nav a.active {
@@ -443,6 +448,10 @@ body.live-page .content {
   background: transparent !important;
 }
 
+a:hover {
+  background-color: #ffff00;
+}
+
 /* Shared full-width name banner link */
 .name-banner {
   position: fixed;
@@ -451,13 +460,13 @@ body.live-page .content {
   z-index: 3000;
   display: block;
   width: 100vw;
-  height: clamp(4.5rem, 10vw, 8.5rem);
+  height: 9.5vw;
   overflow: hidden;
   pointer-events: auto;
   color: #000;
   text-decoration: none;
   font-family: "Times New Roman", Times, serif;
-  font-size: clamp(4.5rem, 10vw, 9.5rem);
+  font-size: 10.3vw;
   font-weight: normal;
   line-height: 0.82;
   letter-spacing: -0.055em;
@@ -466,13 +475,14 @@ body.live-page .content {
 
 .name-banner:hover {
   color: #000;
+  background-color: transparent;
 }
 
 @media (max-width: 600px) {
   .name-banner {
-    height: 3.5rem;
-    font-size: 17vw;
-    letter-spacing: -0.06em;
+    height: clamp(2.5rem, 9.5vw, 3.5rem);
+    font-size: 10.6vw;
+    letter-spacing: -0.07em;
   }
 
   .content {
