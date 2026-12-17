@@ -419,8 +419,8 @@ img.responsive {
 
 /* Solen-style animated gradient background */
 body {
-  background: linear-gradient(270deg, #e0e0ff, #fcffe0, #e0ffe0, #fff0ff) !important;
-  background-size: 800% 800% !important;
+  background: linear-gradient(270deg, #e0e0ff, #fcffe0, #e0ffe0, #fff0ff);
+  background-size: 800% 800%;
   animation: gradientShift 90s ease infinite;
 }
 
@@ -443,7 +443,7 @@ body {
 }
 
 body.live-page {
-  background: #3d3df3 !important;
+  background: #3d3df3;
   animation: none;
 }
 
