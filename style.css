@@ -125,12 +125,16 @@ body {
 }
 
 .sidebar nav a:hover {
-  color: #333;
+  color: rgb(0, 123, 255);
   background-color: transparent;
 }
 
 .sidebar nav a:hover > span {
-  background-color: #ffff00;
+  background-color: #f5f5f5;
+}
+
+.sidebar nav a.light:hover {
+  color: rgb(0, 123, 255) !important;
 }
 
 .sidebar nav a.active {
@@ -449,7 +453,13 @@ body.live-page .content {
 }
 
 a:hover {
-  background-color: #ffff00;
+  background-color: #f5f5f5;
+  color: rgb(0, 123, 255);
+}
+
+.content a:hover {
+  background-color: #f5f5f5;
+  color: rgb(0, 123, 255);
 }
 
 /* Shared full-width name banner link */
@@ -474,8 +484,8 @@ a:hover {
 }
 
 .name-banner:hover {
-  color: #000;
-  background-color: transparent;
+  color: rgb(0, 123, 255);
+  background-color: #f5f5f5;
 }
 
 @media (max-width: 600px) {
